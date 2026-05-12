@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ku" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>دەنگی کوردی | تایبەت بۆ هەمووان</title>
+    <style>
+        :root {
+            --bg-color: #0d1117;
+            --accent-blue: #58a6ff;
+            --card-bg: #161b22;
+            --text-main: #c9d1d9;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            font-family: 'Segoe UI', Tahoma, sans-serif;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        header {
+            width: 100%;
+            padding: 20px;
+            background: var(--card-bg);
+            text-align: center;
+            border-bottom: 1px solid #30363d;
+        }
+
+        /* بەشێ نیشاندانا دەقی (بۆ نەبهیسان) */
+        .text-output {
+            width: 90%;
+            max-width: 600px;
+            height: 300px;
+            background: var(--card-bg);
+            margin: 30px 0;
+            border-radius: 15px;
+            padding: 25px;
+            font-size: 1.5rem;
+            line-height: 1.8;
+            border: 2px solid #30363d;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+            overflow-y: auto;
+        }
+
+        /* دوگمەیا مایکرۆفۆنی (بۆ هەردووک لایەنان) */
+        .controls {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .mic-btn {
+            background-color: var(--accent-blue);
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            border: none;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: transform 0.2s, box-shadow 0.3s;
+            box-shadow: 0 0 15px rgba(88, 166, 255, 0.4);
+        }
+
+        .mic-btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 30px rgba(88, 166, 255, 0.6);
+        }
+
+        .mic-btn:active {
+            transform: scale(0.95);
+        }
+
+        .mic-icon {
+            fill: #0d1117;
+            width: 60px;
+            height: 60px;
+        }
+
+        .info-text {
+            font-size: 1rem;
+            color: #8b949e
+            
